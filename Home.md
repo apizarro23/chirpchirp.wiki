@@ -17,12 +17,11 @@ This project will be a clone of [Twitter](https://twitter.com/). chirpchirp is a
 * COMMENTS
 
 ## **POTENTIAL FEATURES IF TIME ALLOWS**
-* 
-* BOOKINGS
+*FOLLOWERS 
 
 ***
 
-# **PSEUDOCODE OF YOUR REDUX STATE SHAPE**
+# **USEFUL LINKS**
 
 
 
