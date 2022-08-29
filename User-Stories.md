@@ -35,5 +35,5 @@
 
 # Tweets
 - Upon a successful log in, I would like to be able to view other user's tweets /home as well as create my own tweets.
--I would also like to be able to create /create, edit /edit/:tweetId and delete my own tweets. 
+- I would also like to be able to create /create, edit /edit/:tweetId and delete my own tweets. 
 
