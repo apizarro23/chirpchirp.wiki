@@ -1,6 +1,7 @@
 ***
 
 # **FEATURE LIST**
+* USERS
 * CHIRPS
 * COMMENTS
 * LIKES
