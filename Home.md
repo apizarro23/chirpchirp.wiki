@@ -12,5 +12,7 @@ This project will be a clone of [Twitter](https://twitter.com/). chirpchirp is a
 
 [User Stories](https://github.com/apizarro23/chirpchirp/wiki/User-Stories)
 
+[Wireframes](https://github.com/apizarro23/chirpchirp/wiki/Wireframes)
+
 
 
