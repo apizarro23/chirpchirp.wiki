@@ -33,7 +33,7 @@
   - I would like to be logged into the website with a demo username and password.
     - So I can access the site's functionalities without creating an account.
 
-# Tweets
+# Chirps
 - Upon a successful log in, I would like to be able to view other user's tweets `/home` as well as create my own tweets.
 - I would also like to be able to create `/create`, edit `/edit/:chirpId` and delete my own tweets. 
 
