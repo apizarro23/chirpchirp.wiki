@@ -2,7 +2,7 @@
 
 ## Sign Up
 - As a new user, I want to register an account using the create-an-account form.
-  - When I create a new account on the /signup page:
+  - When I create a new account on the `/signup` page:
     - I would like to be able to enter my email, username, and password.
     - I would like the website to create my account upon completion of the create-an-account form.
       - So I can access the website and its functionalities. 
@@ -13,7 +13,7 @@
 
 ## Log In
 - As a user, I want to be able to log into my account via the log-in form.
-  - When I am on the /login page:
+  - When I am on the `/login` page:
     - I would like to be able to enter my username/email and password.
     - I would like my credentials to be validated upon completion of the log-in form, 
       - So I can access the website and its functionalities 
