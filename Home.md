@@ -17,7 +17,7 @@ This project will be a clone of [Twitter](https://twitter.com/). chirpchirp is a
 * COMMENTS
 
 ## **POTENTIAL FEATURES IF TIME ALLOWS**
-*FOLLOWERS 
+* FOLLOWERS
 
 ***
 
