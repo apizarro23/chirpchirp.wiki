@@ -1,4 +1,4 @@
-Welcome to the chirpchirp wiki!
+# Welcome to the chirpchirp wiki!
 
 ***
 
