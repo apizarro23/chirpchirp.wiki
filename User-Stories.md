@@ -37,3 +37,10 @@
 - Upon a successful log in, I would like to be able to view other user's tweets `/home` as well as create my own tweets.
 - I would also like to be able to create `/create`, edit `/edit/:chirpId` and delete my own tweets. 
 
+# Likes
+- Upon tweeting a tweet, I would like to have the ability to like `/like` my own tweet and like other user's tweets as well
+- I would also like to have the ability to change my mind and unlike `/unlike` certain tweets as well. 
+
+# Comments
+- Upon tweeting a tweet, I would like to have the ability to comment on my own tweet /comment/:tweetId as well as comment on other user's tweets as well.
+- I would also like to edit and delete my comment
