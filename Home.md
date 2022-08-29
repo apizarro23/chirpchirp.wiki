@@ -15,5 +15,7 @@ This project will be a clone of [Twitter](https://twitter.com/). chirpchirp is a
 
 # **USEFUL LINKS**
 
+[Database Schema](https://github.com/apizarro23/chirpchirp/wiki/Database-Schema)
+
 
 
