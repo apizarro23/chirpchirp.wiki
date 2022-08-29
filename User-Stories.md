@@ -42,5 +42,5 @@
 - I would also like to have the ability to change my mind and unlike `/unlike` certain tweets as well. 
 
 # Comments
-- Upon tweeting a tweet, I would like to have the ability to comment on my own tweet `/comment/:tweetId` as well as comment on other user's tweets as well.
+- Upon tweeting a tweet, I would like to have the ability to comment on my own tweet `/comment/:chirpId` as well as comment on other user's tweets as well.
 - I would also like to edit and delete my comment
