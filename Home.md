@@ -1,4 +1,4 @@
-Welcome to the aa-airBnB-PROJECT wiki!
+Welcome to the chirpchirp wiki!
 
 ***
 
