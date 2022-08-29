@@ -1,5 +1,7 @@
 # Welcome to the chirpchirp wiki!
 
+This project will be a clone of [Twitter](https://twitter.com/)
+
 ***
 
 # **DATABASE SCHEMA WITH RELATIONSHIPS**
@@ -11,11 +13,11 @@
 ***
 
 # **FEATURE LIST**
-* SPOTS
-* REVIEWS
+* CHIRPS
+* COMMENTS
 
 ## **POTENTIAL FEATURES IF TIME ALLOWS**
-* IMAGES
+* 
 * BOOKINGS
 
 ***
