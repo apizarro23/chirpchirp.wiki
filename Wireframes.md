@@ -7,3 +7,6 @@
 
 # Log In
 <img width="599" alt="Screen Shot 2022-08-29 at 6 42 09 PM" src="https://user-images.githubusercontent.com/61199533/187311523-cdf6be9f-14ac-40c2-846c-765ed0e1bbda.png">
+
+# Home Page
+![twitter homepage](https://user-images.githubusercontent.com/61199533/187311726-ab977162-aa99-47c9-a324-07d7f1e3528c.png)
