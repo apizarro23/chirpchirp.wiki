@@ -20,7 +20,15 @@
 * Logged in users can edit and delete their own comments.
 * All users can view comments.
 
-## 4.  PRODUCTION README
+## 4.  LIKES
+* Logged in users can post likes on chirps.
+* All users can view likes.
+
+## 5.  FOLLOWERS
+* Logged in users can follow other users.
+* All users can view a user's followers.
+
+## 6.  PRODUCTION README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -30,8 +38,8 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 5.  BONUS FEATURES
-* Ability to like chirps.
-* Ability to follow other users
+## 7.  BONUS FEATURES
+* Search bar to find users
+* API plugin for breaking news side bar
 
 ***
