@@ -30,7 +30,7 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 5.  BONUS FEATURE
+## 5.  BONUS FEATURES
 * Ability to like chirps.
 * Ability to follow other users
 
