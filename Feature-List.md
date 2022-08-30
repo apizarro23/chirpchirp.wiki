@@ -1,7 +1,7 @@
 ***
 
 # **MVP FEATURE LIST**
-## 1.  New account creation, log in, log out, and guest/demo login
+## 1.  NEW ACCOUNT CREATION, LOG IN, LOG OUT, and GUEST/DEMO LOGIN
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use certain features without logging in (like posting characters and commenting on them).
