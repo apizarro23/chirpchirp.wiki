@@ -73,7 +73,6 @@
     * I can click "Delete" to permanently delete a Chirp I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
 ## Comments
 
 ### Create Comments
