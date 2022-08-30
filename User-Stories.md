@@ -35,40 +35,40 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying recent Chirps.
       * So that I can easily log out to keep my information secure.
 
 ## Chirps
 
 ### Create Chirps
 
-* As a logged in user, I want to be able to post new FauxTweets.
+* As a logged in user, I want to be able to post new Chirps.
   * When I'm on the `/new-chirp` page:
-    * I can write and submit a new FauxTweet.
+    * I can write and submit a new Chirp.
       * So that I can share my thoughts and memes with my friends.
 
-### Viewing FauxTweets
+### Viewing Chirps
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Chirps.
   * When I'm on the `/chirps` page:
-    * I can view the ten most recently posted FauxTweets.
+    * I can view the ten most recently posted Chirps.
       * So that I can read and interact with the thoughts and memes of my friends.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
+* As a logged in _or_ logged out user, I want to be able to view a specific Chirps and its associated Chirps.
   * When I'm on the `/chirps/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
+    * I can view the content of the Chirp (**BONUS** as well as the associated Comments and Likes).
       * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
 
-### Updating FauxTweets
+### Updating Chirps
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to edit my Chirps by clicking an Edit button associated with the Chirp anywhere that Chirp appears.
   * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+    * I can click "Edit" to make permanent changes to Chirps I have posted.
+      * So that I can fix any errors I make in my Chirps.
 
 ### Deleting Chirps
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to delete my Chirps by clicking a Delete button associated with the Chirps anywhere that Chirp appears.
   * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
+    * I can click "Delete" to permanently delete a Chirp I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
