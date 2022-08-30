@@ -8,7 +8,7 @@ This project will be a clone of [Twitter](https://twitter.com/). chirpchirp is a
 
 [Database Schema](https://github.com/apizarro23/chirpchirp/wiki/Database-Schema)
 
-[Feature List](https://github.com/apizarro23/chirpchirp/wiki/Feature-List)
+[MVP Feature List](https://github.com/apizarro23/chirpchirp/wiki/Feature-List)
 
 [User Stories](https://github.com/apizarro23/chirpchirp/wiki/User-Stories)
 
