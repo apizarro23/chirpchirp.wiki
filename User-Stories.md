@@ -66,7 +66,7 @@
     * I can click "Edit" to make permanent changes to FauxTweets I have posted.
       * So that I can fix any errors I make in my FauxTweets.
 
-### Deleting FauxTweets
+### Deleting Chirps
 
 * As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
   * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
