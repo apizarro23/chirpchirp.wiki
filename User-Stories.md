@@ -57,7 +57,7 @@
 * As a logged in _or_ logged out user, I want to be able to view a specific Chirps and its associated Chirps.
   * When I'm on the `/chirps/:id` page:
     * I can view the content of the Chirp (**BONUS** as well as the associated Comments and Likes).
-      * **BONUS** So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+      * **BONUS** So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the Comments.
 
 ### Updating Chirps
 
@@ -71,4 +71,35 @@
 * As a logged in user, I want to be able to delete my Chirps by clicking a Delete button associated with the Chirps anywhere that Chirp appears.
   * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
     * I can click "Delete" to permanently delete a Chirp I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
+## Comments
+
+### Create Comments
+
+* As a logged in user, I want to be able to post new comments on chirps.
+  * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
+    * I can write and submit a new comment on a chirp.
+      * So that I can share my thoughts on a chirp.
+
+### Viewing Comments
+
+* As a logged in _or_ logged out user, I want to be able to view comments on any chirp.
+  * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
+    * I can view the comments of the chirp.
+      * So that I can read and interact with the comments of my friends.
+
+### Updating Comments
+
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that comment appears.
+  * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
+    * I can click "Edit" to make permanent changes to comments I have posted.
+      * So that I can fix any errors I make in my comments.
+
+### Deleting Commnets
+
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comments anywhere that comment appears.
+  * When I'm on the `/chirps`, `/chirps/:id`, or `/users/:id/chirps` pages:
+    * I can click "Delete" to permanently delete a comment I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
