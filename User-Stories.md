@@ -57,7 +57,7 @@
 * As a logged in _or_ logged out user, I want to be able to view a specific Chirps and its associated Chirps.
   * When I'm on the `/chirps/:id` page:
     * I can view the content of the Chirp (**BONUS** as well as the associated Comments and Likes).
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+      * **BONUS** So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
 
 ### Updating Chirps
 
