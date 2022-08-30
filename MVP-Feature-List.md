@@ -31,5 +31,7 @@
 * Code snippets to highlight the best code
 
 ## 5.  BONUS FEATURE
+* Ability to like chirps.
+* Ability to follow other users
 
 ***
