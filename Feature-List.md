@@ -11,9 +11,25 @@
 ## 2.  HOSTING TO HEROKU
 
 ## 3.  CHIRPS
+* Logged in users can post chirps.
+* Logged in users can edit and delete their own chirps.
+* All users can view chirps.
 
 ## 3.  COMMENTS
-## 4.  LIKES
-## 5.  FOLLOWERS and FOLLOWING
+* Logged in users can post comments on chirps.
+* Logged in users can edit and delete their own comments.
+* All users can view comments.
+
+## 4.  PRODUCTION README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+
+## 5.  BONUS FEATURE
 
 ***
